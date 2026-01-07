@@ -1,5 +1,13 @@
 # Révision du Projet - Examen 1
 
+## Documentation API (générée)
+
+La documentation **des APIs publiques** (services, modèles, composants, routes) est disponible dans :
+
+- `docs/README.md`
+- `docs/examen-1/API.md` et `docs/examen-1/USAGE.md`
+- `docs/examen-2/API.md` et `docs/examen-2/USAGE.md`
+
 ## Instructions de préparation du projet Angular
 
 Ce document résume les étapes pour créer, tester et préparer un projet Angular vide version 18 et modulaire avant de venir à la salle.
