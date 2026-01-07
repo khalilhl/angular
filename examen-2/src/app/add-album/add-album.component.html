@@ -1,0 +1,30 @@
+<h1>Ajouter un album</h1>
+<form [formGroup]="albumForm" (ngSubmit)="onSubmit()">
+  <div class="form-group">
+    <label for="title">Titre</label>
+    <input 
+      type="text" 
+      id="title" 
+      formControlName="title" 
+      class="form-control"
+      [class.error]="albumForm.get('title')?.invalid && (albumForm.get('title')?.dirty || albumForm.get('title')?.touched)">
+    @if (getFieldError('title')) {
+      <div class="error-message">{{ getFieldError('title') }}</div>
+    }
+  </div>
+
+  <div class="form-group">
+    <label for="coverPicture">Photo de couverture</label>
+    <input 
+      type="text" 
+      id="coverPicture" 
+      formControlName="coverPicture" 
+      class="form-control"
+      [class.error]="albumForm.get('coverPicture')?.invalid && (albumForm.get('coverPicture')?.dirty || albumForm.get('coverPicture')?.touched)">
+    @if (getFieldError('coverPicture')) {
+      <div class="error-message">{{ getFieldError('coverPicture') }}</div>
+    }
+  </div>
+
+  <button type="submit" [disabled]="albumForm.invalid" class="btn-submit">Ajouter</button>
+</form>

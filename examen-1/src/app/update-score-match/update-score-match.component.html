@@ -1,0 +1,18 @@
+@if (match) {
+  <form [formGroup]="scoreForm" (ngSubmit)="onSubmit()">
+    <h2>Modifier le score du match</h2>
+    <p>{{ match.equipeA.nom }} VS {{ match.equipeB.nom }}</p>
+    
+    <div>
+      <label for="scoreEquipeA">Score {{ match.equipeA.nom }}</label>
+      <input type="number" id="scoreEquipeA" formControlName="scoreEquipeA" min="0" required>
+    </div>
+
+    <div>
+      <label for="scoreEquipeB">Score {{ match.equipeB.nom }}</label>
+      <input type="number" id="scoreEquipeB" formControlName="scoreEquipeB" min="0" required>
+    </div>
+
+    <button type="submit" [disabled]="scoreForm.invalid">Enregistrer</button>
+  </form>
+}

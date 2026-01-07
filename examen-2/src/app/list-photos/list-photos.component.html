@@ -1,0 +1,24 @@
+@if (isLoading) {
+  <div class="loading">Chargement des photos...</div>
+} @else {
+  @if (album) {
+    <div class="album-header">
+      <a [routerLink]="['/albums']" class="back-link">← Retour aux albums</a>
+      <h2 class="album-title">{{ album.title }}</h2>
+    </div>
+  }
+  
+  @if (errorMessage) {
+    <div class="error">{{ errorMessage }}</div>
+  } @else {
+    <div class="photos-container">
+      @if (photos.length === 0) {
+        <p class="no-photos">Aucune photo dans cet album</p>
+      } @else {
+        @for (photo of photos; track photo.id) {
+          <app-photo [photo]="photo"></app-photo>
+        }
+      }
+    </div>
+  }
+}

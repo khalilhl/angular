@@ -1,0 +1,21 @@
+@if (isLoading) {
+  <div class="loading">Chargement des albums...</div>
+} @else if (errorMessage) {
+  <div class="error">{{ errorMessage }}</div>
+} @else {
+  <div class="albums-container">
+    @if (albums.length === 0) {
+      <p>Aucun album disponible</p>
+    } @else {
+      @for (album of albums; track album.id) {
+        <div class="album-item">
+          <button class="btn-delete" (click)="deleteAlbum(album.id)">supprimer</button>
+          <img [src]="album.coverPicture" [alt]="album.title" class="album-cover">
+          <h3 class="album-title">
+            <a [routerLink]="['/albums/photos', album.id]">{{ album.title }}</a>
+          </h3>
+        </div>
+      }
+    }
+  </div>
+}

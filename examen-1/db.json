@@ -1,0 +1,46 @@
+{
+  "equipes": [
+    {
+      "id": "1",
+      "nom": "Equipe 1",
+      "natif": "Senior"
+    },
+    {
+      "id": "2",
+      "nom": "Equipe 2",
+      "natif": "Junior"
+    },
+    {
+      "id": "3",
+      "nom": "Equipe 3",
+      "natif": "Senior"
+    },
+    {
+      "id": "4",
+      "nom": "Equipe 4",
+      "natif": "Junior"
+    }
+  ],
+  "matchs": [
+    {
+      "id": "1767726417818",
+      "date": "2026-01-06",
+      "heure": "22:06",
+      "lieu": "ttt",
+      "equipeA": {
+        "id": "1",
+        "nom": "Equipe 1",
+        "natif": "Senior"
+      },
+      "equipeB": {
+        "id": "3",
+        "nom": "Equipe 3",
+        "natif": "Senior"
+      },
+      "score": {
+        "equipeA": 0,
+        "equipeB": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "albums": [
+    {
+      "id": "1",
+      "title": "Eté 2023",
+      "creationDate": "2023-06-01",
+      "archived": 0,
+      "coverPicture": "assets/images/ete2023.svg"
+    },
+    {
+      "id": "2",
+      "title": "Aid 20234",
+      "creationDate": "2024-04-10",
+      "archived": 0,
+      "coverPicture": "assets/images/aid2024.svg"
+    },
+    {
+      "id": "3",
+      "title": "Anniversaire Mai 2024",
+      "creationDate": "2024-05-15",
+      "archived": 0,
+      "coverPicture": "assets/images/anniversaire.svg"
+    },
+    {
+      "id": "4",
+      "title": "Vacances 2022",
+      "creationDate": "2022-08-01",
+      "archived": 1,
+      "coverPicture": "assets/images/ete2023.svg"
+    },
+    {
+      "id": "5",
+      "title": "Noël 2023",
+      "creationDate": "2023-12-25",
+      "archived": 1,
+      "coverPicture": "assets/images/aid2024.svg"
+    }
+  ],
+  "photos": [
+    {
+      "id": "1",
+      "title": "First swim",
+      "creationDate": "2024-05-15",
+      "description": "Première baignade du bébé",
+      "source": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=400",
+      "idAlbum": 3
+    },
+    {
+      "id": "2",
+      "title": "Pic Nic Tabarka",
+      "creationDate": "2024-05-16",
+      "description": "Pique-nique à Tabarka",
+      "source": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=400",
+      "idAlbum": 3
+    },
+    {
+      "id": "3",
+      "title": "Plage été 2023",
+      "creationDate": "2023-06-05",
+      "description": "Journée à la plage",
+      "source": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400",
+      "idAlbum": 1
+    },
+    {
+      "id": "4",
+      "title": "Famille été",
+      "creationDate": "2023-06-10",
+      "description": "Photo de famille",
+      "source": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=400",
+      "idAlbum": 1
+    }
+  ]
+}

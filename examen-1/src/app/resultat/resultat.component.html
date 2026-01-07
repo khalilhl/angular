@@ -1,0 +1,6 @@
+<h1>Les équipes gagnantes:</h1>
+<ul>
+  @for (gagnant of equipesGagnantes; track gagnant.matchNum) {
+    <li>Match: {{ gagnant.matchNum }} - {{ gagnant.equipeNom }}</li>
+  }
+</ul>

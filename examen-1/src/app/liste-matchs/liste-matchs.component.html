@@ -1,0 +1,9 @@
+<h1>Liste des matchs</h1>
+<ul>
+  @for (match of matchs; track match.id; let i = $index) {
+    <li>
+      Match {{ i + 1 }} : {{ match.equipeA.nom }} ({{ match.score.equipeA }}) VS {{ match.equipeB.nom }} ({{ match.score.equipeB }}) 
+      <a [routerLink]="['/modifier-score', match.id]">Modifier Score</a>
+    </li>
+  }
+</ul>

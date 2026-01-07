@@ -1,0 +1,57 @@
+<form [formGroup]="matchForm" (ngSubmit)="onSubmit()">
+  <div>
+    <label for="date">Date jj/mm/aaaa</label>
+    <input type="date" id="date" formControlName="date" required>
+    @if (getFieldError('date')) {
+      <span class="error-message">{{ getFieldError('date') }}</span>
+    }
+  </div>
+
+  <div>
+    <label for="heure">Heure --:--</label>
+    <input type="time" id="heure" formControlName="heure" required>
+    @if (getFieldError('heure')) {
+      <span class="error-message">{{ getFieldError('heure') }}</span>
+    }
+  </div>
+
+  <div>
+    <label for="lieu">Lieu</label>
+    <input type="text" id="lieu" formControlName="lieu" required>
+    @if (getFieldError('lieu')) {
+      <span class="error-message">{{ getFieldError('lieu') }}</span>
+    }
+  </div>
+
+  <div>
+    <label for="equipeA">Equipe A</label>
+    <select id="equipeA" formControlName="equipeA" required>
+      <option value="">Sélectionner une équipe</option>
+      @for (equipe of equipes; track equipe.id) {
+        <option [value]="equipe.id">{{ equipe.nom }}</option>
+      }
+    </select>
+    @if (getFieldError('equipeA')) {
+      <span class="error-message">{{ getFieldError('equipeA') }}</span>
+    }
+  </div>
+
+  <div>
+    <label for="equipeB">Equipe B</label>
+    <select id="equipeB" formControlName="equipeB" required>
+      <option value="">Sélectionner une équipe</option>
+      @for (equipe of equipes; track equipe.id) {
+        <option [value]="equipe.id">{{ equipe.nom }}</option>
+      }
+    </select>
+    @if (getFieldError('equipeB')) {
+      <span class="error-message">{{ getFieldError('equipeB') }}</span>
+    }
+  </div>
+
+  @if (errorMessage) {
+    <div class="error-message">{{ errorMessage }}</div>
+  }
+
+  <button type="submit" [disabled]="matchForm.invalid">Soumettre</button>
+</form>

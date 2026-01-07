@@ -1,0 +1,54 @@
+.loading {
+  text-align: center;
+  padding: 50px;
+  font-size: 18px;
+  color: #666;
+}
+
+.error {
+  text-align: center;
+  padding: 50px;
+  color: red;
+  font-size: 16px;
+  background-color: #ffe6e6;
+  margin: 20px;
+  border-radius: 5px;
+  border: 1px solid #ff9999;
+}
+
+h1 {
+  padding: 20px;
+  margin: 0;
+  font-size: 28px;
+  color: #333;
+}
+
+.albums-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.album-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.album-cover {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.album-title {
+  margin: 0;
+  font-size: 18px;
+  text-align: center;
+  color: #333;
+}
+
